@@ -1,0 +1,20 @@
+# Datos locales del usuario (incluye datos de encuestas: NO subir)
+data/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Artefactos de compilación (PyInstaller)
+build/
+dist/
+*.spec
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Sistema
+.DS_Store
+Thumbs.db
